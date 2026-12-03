@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-02T09:23:45.650Z",
+  "generatedAt": "2026-12-03T09:23:45.018Z",
   "stocks": [
     {
       "id": "samsung",
       "source": "네이버 금융 (005930.KS)",
       "count": 1470,
       "first": {
-        "date": "2020-12-02",
-        "value": 69500
+        "date": "2020-12-03",
+        "value": 69700
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 193900
+        "date": "2026-12-03",
+        "value": 199700
       }
     },
     {
@@ -19,12 +19,12 @@
       "source": "네이버 금융 (005935.KS)",
       "count": 1470,
       "first": {
-        "date": "2020-12-02",
-        "value": 63800
+        "date": "2020-12-03",
+        "value": 64400
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 157800
+        "date": "2026-12-03",
+        "value": 164700
       }
     },
     {
@@ -32,12 +32,12 @@
       "source": "네이버 금융 (000660.KS)",
       "count": 1470,
       "first": {
-        "date": "2020-12-02",
-        "value": 109000
+        "date": "2020-12-03",
+        "value": 111500
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 1280000
+        "date": "2026-12-03",
+        "value": 1332000
       }
     },
     {
@@ -45,38 +45,38 @@
       "source": "네이버 금융 MU.O (MU)",
       "count": 1506,
       "first": {
-        "date": "2020-12-02",
-        "value": 69.11
+        "date": "2020-12-03",
+        "value": 69.9
       },
       "last": {
-        "date": "2026-12-01",
-        "value": 731.58
+        "date": "2026-12-02",
+        "value": 719.51
       }
     },
     {
       "id": "hynix-adr",
       "source": "네이버 금융 SKHY.O (SKHY)",
-      "count": 101,
+      "count": 102,
       "first": {
         "date": "2026-07-10",
         "value": 168.01
       },
       "last": {
-        "date": "2026-12-01",
-        "value": 133.98
+        "date": "2026-12-02",
+        "value": 131.38
       }
     },
     {
       "id": "kioxia",
       "source": "네이버 금융 285A.T (285A.T)",
-      "count": 474,
+      "count": 475,
       "first": {
         "date": "2024-12-18",
         "value": 533.7
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 9644
+        "date": "2026-12-03",
+        "value": 10370
       }
     }
   ],
@@ -84,65 +84,65 @@
     {
       "id": "DRAM_DDR4_16Gb_3200",
       "source": "kiwoom, dramexchange",
-      "count": 119,
+      "count": 120,
       "first": {
         "date": "2026-06-16",
         "value": 67.5
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 75
+        "date": "2026-12-03",
+        "value": 73.875
       }
     },
     {
       "id": "DRAM_DDR4_8Gb_3200",
       "source": "dramexchange",
-      "count": 62,
+      "count": 63,
       "first": {
         "date": "2026-09-07",
         "value": 45.357
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 41.571
+        "date": "2026-12-03",
+        "value": 41.196
       }
     },
     {
       "id": "DRAM_DDR5_16Gb_4800",
       "source": "kiwoom, dramexchange",
-      "count": 119,
+      "count": 120,
       "first": {
         "date": "2026-06-16",
         "value": 45
       },
       "last": {
-        "date": "2026-12-02",
-        "value": 59
+        "date": "2026-12-03",
+        "value": 58.3
       }
     },
     {
       "id": "NAND_1Tb_QLC_CFM",
       "source": "cfm",
-      "count": 57,
+      "count": 58,
       "first": {
         "date": "2026-09-07",
         "value": 26
       },
       "last": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 20
       }
     },
     {
       "id": "NAND_1Tb_TLC_CFM",
       "source": "cfm",
-      "count": 57,
+      "count": 58,
       "first": {
         "date": "2026-09-07",
         "value": 29
       },
       "last": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 29
       }
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:16:51.889Z",
+  "generatedAt": "2027-01-01T09:17:14.612Z",
   "stocks": [
     {
       "id": "samsung",
@@ -45,25 +45,25 @@
       "source": "네이버 금융 MU.O (MU)",
       "count": 1506,
       "first": {
-        "date": "2020-12-31",
-        "value": 75.18
+        "date": "2021-01-04",
+        "value": 74.05
       },
       "last": {
-        "date": "2026-12-30",
-        "value": 698.22
+        "date": "2026-12-31",
+        "value": 680.03
       }
     },
     {
       "id": "hynix-adr",
       "source": "네이버 금융 SKHY.O (SKHY)",
-      "count": 121,
+      "count": 122,
       "first": {
         "date": "2026-07-10",
         "value": 168.01
       },
       "last": {
-        "date": "2026-12-30",
-        "value": 116.08
+        "date": "2026-12-31",
+        "value": 115.24
       }
     },
     {
@@ -177,26 +177,26 @@
     {
       "id": "CONTRACT_DRAM_DDR4_8Gb_1Gx8",
       "source": "TrendForce",
-      "count": 4,
+      "count": 5,
       "first": {
         "date": "2026-07-31",
         "value": 24
       },
       "last": {
-        "date": "2026-10-30",
-        "value": 27.5
+        "date": "2026-11-30",
+        "value": 28
       }
     },
     {
       "id": "CONTRACT_DRAM_DDR5_8GB_SO_DIMM",
       "source": "TrendForce",
-      "count": 4,
+      "count": 5,
       "first": {
         "date": "2026-07-31",
         "value": 130
       },
       "last": {
-        "date": "2026-10-30",
+        "date": "2026-11-30",
         "value": 165
       }
     },
